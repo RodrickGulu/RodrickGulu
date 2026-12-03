@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://YOUR-PORTFOLIO-URL">
+  <a href="https://gulu-portfolio.vercel.app">
     <img src="https://raw.githubusercontent.com/RodrickGulu/RodrickGulu/main/assets/portfolio-scroll.gif" width="800" alt="Scrolling preview of my portfolio website" />
   </a>
 </p>
@@ -24,7 +24,7 @@
 <p align="center">
   <a href="mailto:rodrickgulu13@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
   <a href="https://wa.me/254791008970"><img src="https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white" /></a>
-  <a href="https://YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-111111?logo=vercel&logoColor=white" /></a>
+  <a href="https://gulu-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111111?logo=vercel&logoColor=white" /></a>
 </p>
 
 ## 🚀 About me
@@ -51,6 +51,7 @@ Today I work in the ICT department at **NGAAF**, supporting live systems and hel
 | **GlaucoVision** | Deep learning model (CNN) that detects glaucoma from retinal images. Final year project, graded A | [Code](https://github.com/RodrickGulu/Final_Year_Project/blob/main/training_model_with_blurry_image_filter.ipynb) · [Live demo](https://glaucoma-detection.vercel.app/) |
 | **Retinal Image Classifier** | Checks an uploaded image is a retinal scan before it reaches the diagnosis model | [Code](https://github.com/RodrickGulu/Final_Year_Project/blob/main/retinal1.ipynb) |
 | **Hit After Hit Studio** | Responsive website for a creative studio, with an editorial layout | [Visit site](https://hahrec.vercel.app/) |
+| **My Portfolio Website** | Personal developer portfolio showcasing technical skills, projects, and software development experience. | [Visit site](https://gulu-portfolio.vercel.app/) |
 
 ## 🧰 Tech stack
 <p>
@@ -82,6 +83,11 @@ Also: Deep Learning, Computer Vision, Networking, Cisco Packet Tracer, Cloud & S
 
 ## 🔄 Recently updated repos
 <!-- REPOS:START -->
+- [**gulu_portfolio**](https://github.com/RodrickGulu/gulu_portfolio) — No description yet `JavaScript`
+- [**glaucoma_detection**](https://github.com/RodrickGulu/glaucoma_detection) — No description yet `Python`
+- [**hahrec**](https://github.com/RodrickGulu/hahrec) — No description yet `CSS`
+- [**hahrec-backend**](https://github.com/RodrickGulu/hahrec-backend) — No description yet `JavaScript`
+- [**Final_Year_Project**](https://github.com/RodrickGulu/Final_Year_Project) — This repository is for my final year project for my Bachelors in IT `Jupyter Notebook`
 <!-- REPOS:END -->
 
 ## 📬 Let's talk
