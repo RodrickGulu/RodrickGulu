@@ -73,9 +73,10 @@ Today I work in the ICT department at **NGAAF**, supporting live systems and hel
 Also: Deep Learning, Computer Vision, Networking, Cisco Packet Tracer, Cloud & Security basics.
 
 ## 📊 GitHub stats
+
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=RodrickGulu&show_icons=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodrickGulu&layout=compact&theme=tokyonight" />
+  <img height="170" src="profile/stats.svg" alt="GitHub Stats" />
+  <img height="170" src="profile/top-langs.svg" alt="Top Languages" />
 </p>
 
 ## 🐍 Contribution snake
